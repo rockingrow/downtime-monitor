@@ -1,3 +1,5 @@
+![Trading ecosystem: Ingester, QTE, Broker and Worker, with Strategies, Forecast and TradingView](docs/assets/ecosystem-landscape.png)
+
 # downtime-monitor
 
 Lightweight Python script that monitors internet connectivity and logs every outage and high-latency event to daily text files.
